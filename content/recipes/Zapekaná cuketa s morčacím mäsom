@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "slug": "zapekana-cuketa-s-morcacim-masom",
+  "title": "Zapekaná cuketa s morčacím mäsom",
+  "description": "Plnená cuketa so šťavnatým morčacím mäsom, bylinkami a zlatistou syrovou vrstvou. Vhodná ako ľahký obed alebo večera.",
+  "status": "draft",
+  "featured": false,
+  "servings": 4,
+  "totalMinutes": 45,
+  "categories": [
+    "hlavné jedlo",
+    "obed",
+    "večera"
+  ],
+  "image": "/assets/images/fallback.svg",
+  "ingredients": [
+    {
+      "amount": 2,
+      "unit": "ks",
+      "name": "cuketa",
+      "note": "veľké, spolu približne 800–1000 g"
+    },
+    {
+      "amount": 500,
+      "unit": "g",
+      "name": "mleté morčacie prsia",
+      "note": "prípadne morčacie mäso nakrájané nadrobno"
+    },
+    {
+      "amount": 80,
+      "unit": "g",
+      "name": "cibuľa",
+      "note": "nakrájaná nadrobno"
+    },
+    {
+      "amount": 2,
+      "unit": "strúčiky",
+      "name": "cesnak",
+      "note": ""
+    },
+    {
+      "amount": 1,
+      "unit": "PL",
+      "name": "paradajkový pretlak",
+      "note": "približne 20 g"
+    },
+    {
+      "amount": 125,
+      "unit": "g",
+      "name": "mozzarella",
+      "note": ""
+    },
+    {
+      "amount": 50,
+      "unit": "g",
+      "name": "parmezán",
+      "note": "nastrúhaný"
+    },
+    {
+      "amount": 1,
+      "unit": "ČL",
+      "name": "olivový olej",
+      "note": "približne 5 ml"
+    },
+    {
+      "amount": 1,
+      "unit": "ČL",
+      "name": "sušené oregano",
+      "note": ""
+    },
+    {
+      "amount": 1,
+      "unit": "ČL",
+      "name": "sušená bazalka",
+      "note": ""
+    },
+    {
+      "amount": 1,
+      "unit": "ČL",
+      "name": "údená paprika",
+      "note": ""
+    },
+    {
+      "amount": 0.5,
+      "unit": "ČL",
+      "name": "bylinková soľ",
+      "note": ""
+    },
+    {
+      "amount": 0.25,
+      "unit": "ČL",
+      "name": "mleté čierne korenie",
+      "note": ""
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rúru predhrej na 190 °C.",
+      "timerMinutes": null
+    },
+    {
+      "text": "Cukety umy, pozdĺžne rozrež na polovice a vydlab ich stred. Po obvode ponechaj približne 1 cm hrubú vrstvu dužiny.",
+      "timerMinutes": null
+    },
+    {
+      "text": "Vydlabanú cuketovú dužinu nasekaj nadrobno.",
+      "timerMinutes": null
+    },
+    {
+      "text": "Cibuľu nakrájaj na malé kocky. Cesnak nasekaj alebo pretlač.",
+      "timerMinutes": null
+    },
+    {
+      "text": "Na panvici rozohrej olivový olej a krátko opeč cibuľu. Pridaj cesnak, paradajkový pretlak a morčacie mäso. Za pravidelného miešania opekaj, kým sa mäso zatiahne.",
+      "timerMinutes": null
+    },
+    {
+      "text": "Primiešaj nasekanú cuketovú dužinu. Zmes ochuť oreganom, bazalkou, údenou paprikou, bylinkovou soľou a čiernym korením. Krátko ju podus.",
+      "timerMinutes": 5
+    },
+    {
+      "text": "Mäsovou zmesou naplň cuketové polovice a poukladaj ich do zapekacej misy alebo na pekáč.",
+      "timerMinutes": null
+    },
+    {
+      "text": "Na naplnené cukety rozlož kúsky mozzarelly a posyp ich nastrúhaným parmezánom.",
+      "timerMinutes": null
+    },
+    {
+      "text": "Cukety peč pri 190 °C približne 25–30 minút, kým nezmäknú a syr na povrchu nezíska zlatistú farbu.",
+      "timerMinutes": 30
+    }
+  ],
+  "notes": [
+    "Cukety môžeš po vydlabaní jemne osoliť.",
+    "Podávaj so zeleninovým šalátom alebo pečenými zemiakmi."
+  ],
+  "source": {
+    "type": "manual",
+    "author": "Simona Kollárová",
+    "url": "https://fitshaker.sk/zapekana-cuketa-s-morcacim-masom"
+  }
+}
+Čas prípravy, počet porcií, suroviny a postup sú spracované podľa pôvodného receptu; formulácie postupu sú upravené do jednotného formátu šablóny. 
+
+
+
