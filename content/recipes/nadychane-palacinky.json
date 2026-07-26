@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "slug": "nadychane-palacinky",
+  "title": "Nadýchané palacinky",
+  "description": "Mäkké raňajkové palacinky s jednoduchým cestom a ovocím.",
+  "status": "published",
+  "featured": true,
+  "servings": 4,
+  "totalMinutes": 20,
+  "categories": ["raňajky", "sladké", "do 30 minút"],
+  "image": "/assets/images/nadychane-palacinky.svg",
+  "ingredients": [
+    {"amount": 220, "unit": "g", "name": "hladká múka"},
+    {"amount": 2, "unit": "ČL", "name": "prášok do pečiva"},
+    {"amount": 2, "unit": "PL", "name": "cukor"},
+    {"amount": 1, "unit": "štipka", "name": "soľ"},
+    {"amount": 300, "unit": "ml", "name": "mlieko"},
+    {"amount": 1, "unit": "ks", "name": "vajce"},
+    {"amount": 40, "unit": "g", "name": "roztopené maslo"},
+    {"amount": null, "unit": "", "name": "ovocie a javorový sirup", "note": "na podávanie"}
+  ],
+  "steps": [
+    {"text": "V mise premiešajte múku, prášok do pečiva, cukor a soľ."},
+    {"text": "V druhej nádobe rozmiešajte mlieko, vajce a roztopené maslo."},
+    {"text": "Tekutú zmes krátko vmiešajte do suchej. Menšie hrudky neprekážajú."},
+    {"text": "Na mierne vymastenej panvici opekajte menšie palacinky približne dve minúty z každej strany.", "timerMinutes": 4},
+    {"text": "Podávajte s ovocím, jogurtom alebo javorovým sirupom."}
+  ],
+  "notes": ["Cesto nemiešajte príliš dlho, aby palacinky zostali ľahké."],
+  "source": {"type": "sample", "author": "Vzorový recept", "url": ""}
+}

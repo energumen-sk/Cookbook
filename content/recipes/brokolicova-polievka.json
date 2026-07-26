@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "slug": "brokolicova-polievka",
+  "title": "Brokolicová polievka",
+  "description": "Krémová a výživná polievka z brokolice, zemiakov a jemnej smotany.",
+  "status": "published",
+  "featured": true,
+  "servings": 4,
+  "totalMinutes": 40,
+  "categories": ["polievka", "vegetariánske", "jeden hrniec"],
+  "image": "/assets/images/brokolicova-polievka.svg",
+  "ingredients": [
+    {"amount": 1, "unit": "ks", "name": "cibuľa"},
+    {"amount": 2, "unit": "strúčiky", "name": "cesnak"},
+    {"amount": 1, "unit": "ks", "name": "zemiak", "note": "stredný"},
+    {"amount": 500, "unit": "g", "name": "brokolica"},
+    {"amount": 750, "unit": "ml", "name": "zeleninový vývar"},
+    {"amount": 100, "unit": "ml", "name": "smotana na varenie"},
+    {"amount": 2, "unit": "PL", "name": "olivový olej"},
+    {"amount": null, "unit": "", "name": "soľ a čierne korenie", "note": "podľa chuti"},
+    {"amount": null, "unit": "", "name": "muškátový oriešok", "note": "štipka"}
+  ],
+  "steps": [
+    {"text": "Cibuľu a cesnak nakrájajte nadrobno a na olivovom oleji ich opečte do sklovita."},
+    {"text": "Pridajte zemiak nakrájaný na kocky a brokolicu rozdelenú na menšie ružičky. Zalejte vývarom."},
+    {"text": "Varte prikryté približne 20 minút, kým zelenina nezmäkne.", "timerMinutes": 20},
+    {"text": "Polievku rozmixujte dohladka, prilejte smotanu a dochuťte soľou, korením a muškátovým orieškom."},
+    {"text": "Podávajte horúcu s krutónmi alebo opečenými semienkami."}
+  ],
+  "notes": ["Časť brokolice môžete pred mixovaním odložiť a vložiť späť do hotovej polievky."],
+  "source": {"type": "sample", "author": "Vzorový recept", "url": ""}
+}

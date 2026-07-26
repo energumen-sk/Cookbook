@@ -1,0 +1,62 @@
+name: Importovať recept
+about: Vytvorí návrh receptu z webovej URL alebo textu z Instagramu.
+title: "[IMPORT] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Automatizácia vytvorí **koncept** receptu a otvorí Pull Request. Pred publikovaním skontrolujte množstvá, jednotky, teploty a časy.
+
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: Typ zdroja
+      options:
+        - Webová stránka
+        - Instagram
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: URL receptu
+      description: Odkaz na recept alebo Instagram príspevok.
+      placeholder: https://...
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Názov receptu
+      description: Voliteľné. Pri Instagrame ho odporúčame vyplniť.
+      placeholder: Krémové cestoviny s hráškom
+
+  - type: textarea
+    id: text
+    attributes:
+      label: Text receptu alebo popis z Instagramu
+      description: Pri Instagrame vložte popis, suroviny a postup. Pri bežnej receptovej stránke môže zostať prázdne.
+      placeholder: |
+        Ingrediencie
+        400 g cestovín
+        200 ml smotany
+
+        Postup
+        1. Uvarte cestoviny...
+
+  - type: textarea
+    id: note
+    attributes:
+      label: Poznámka
+      description: Vlastná úprava, ktorú chcete pri recepte zachovať.
+      placeholder: Nabudúce pridať menej soli.
+
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Kontrola
+      options:
+        - label: Rozumiem, že automaticky vytvorený recept musím pred publikovaním skontrolovať.
+          required: true

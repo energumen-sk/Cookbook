@@ -1,0 +1,41 @@
+<section class="add-page shell">
+  <div class="add-intro">
+    <span class="eyebrow">Pridávanie receptov</span>
+    <h1>Vložte odkaz a nechajte GitHub vytvoriť koncept</h1>
+    <p>Bežná receptová stránka sa načíta zo štruktúrovaných Recipe dát. Pri Instagrame vložte aj text popisu, suroviny alebo postup.</p>
+  </div>
+
+  <div class="add-options">
+    <article class="add-card add-card-primary">
+      <span class="add-number">01</span>
+      <h2>Import z URL alebo Instagramu</h2>
+      <p>Otvorí sa GitHub formulár. Automatizácia uloží koncept receptu priamo do priečinka receptov a pošle odkaz na jeho úpravu.</p>
+      <a class="button button-primary" href="{{issue_url}}" target="_blank" rel="noreferrer">Otvoriť importný formulár</a>
+      <small>{{issue_hint}}</small>
+    </article>
+
+    <article class="add-card">
+      <span class="add-number">02</span>
+      <h2>Ručné pridanie</h2>
+      <p>Skopírujte vzorový JSON, vyplňte údaje a uložte ho ako nový súbor do priečinka <code>content/recipes</code>.</p>
+      <a class="button button-quiet" href="{{manual_url}}" target="_blank" rel="noreferrer">Otvoriť vzor receptu</a>
+    </article>
+
+    <article class="add-card">
+      <span class="add-number">03</span>
+      <h2>Úprava vzhľadu</h2>
+      <p>Farby, písma a rozostupy sú v <code>site/assets/theme.css</code>. Štruktúra detailu je v <code>site/templates/recipe.html</code>.</p>
+      <a class="button button-quiet" href="{{theme_url}}" target="_blank" rel="noreferrer">Upraviť tému na GitHube</a>
+    </article>
+  </div>
+
+  <section class="workflow-card">
+    <h2>Ako prebehne import</h2>
+    <ol class="workflow-steps">
+      <li><strong>Vložíte URL</strong><span>a pri Instagrame aj text príspevku.</span></li>
+      <li><strong>GitHub Action vytvorí koncept</strong><span>v jednotnej receptovej štruktúre.</span></li>
+      <li><strong>Skontrolujete JSON</strong><span>a opravíte množstvá, teploty alebo postup.</span></li>
+      <li><strong>Zmeníte status na published</strong><span>a receptár sa automaticky publikuje.</span></li>
+    </ol>
+  </section>
+</section>

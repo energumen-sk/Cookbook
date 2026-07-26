@@ -1,0 +1,40 @@
+<section class="home-hero shell">
+  <div class="hero-copy">
+    <span class="eyebrow">Osobný receptár</span>
+    <h1>{{home_title}}</h1>
+    <p>{{home_intro}}</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="{{base}}/pridat/">Pridať recept</a>
+      <a class="button button-quiet" href="#recepty">Prejsť na recepty</a>
+    </div>
+  </div>
+  <div class="hero-note" aria-label="Výhody receptára">
+    <div class="hero-note-icon">✦</div>
+    <strong>Jedna šablóna pre všetko</strong>
+    <span>Zmenou farieb alebo rozloženia upravíte celý receptár naraz.</span>
+  </div>
+</section>
+
+<section class="controls shell" aria-label="Vyhľadávanie a filtre">
+  <label class="search-box">
+    <span class="visually-hidden">Hľadať recept</span>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m1.35-5.15A6.5 6.5 0 1 1 5 11.5a6.5 6.5 0 0 1 13 0Z"/></svg>
+    <input id="recipe-search" type="search" placeholder="Hľadať recept alebo surovinu…" autocomplete="off">
+  </label>
+  <div class="category-strip" id="category-filters">{{category_chips}}</div>
+</section>
+
+<section class="recipe-section shell" id="recepty">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">Zbierka</span>
+      <h2>Všetky recepty</h2>
+    </div>
+    <p id="recipe-count">{{recipe_count_label}}</p>
+  </div>
+  <div class="recipe-grid" id="recipe-grid">{{recipe_cards}}</div>
+  <div class="empty-state" id="empty-state" hidden>
+    <strong>Nenašiel sa žiadny recept.</strong>
+    <span>Skúste inú frázu alebo zrušte filter.</span>
+  </div>
+</section>

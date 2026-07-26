@@ -1,0 +1,9 @@
+{
+    "title":  "Cookbook",
+    "description":  "Zbierka overených receptov",
+    "repository":  "energumen-sk/Cookbook",
+    "homeTitle":  "Recepty, ktoré sa oplatí variť znova",
+    "homeIntro":  "Uložte si recept z webu alebo Instagramu, upravte ho podľa seba a majte ho vždy poruke.",
+    "footerText":  "Cookbook - obsah ulozeny na GitHube",
+    "defaultServings":  4
+}

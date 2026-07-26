@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "slug": "nazov-receptu-bez-diakritiky",
+  "title": "Názov receptu",
+  "description": "Krátky opis receptu.",
+  "status": "draft",
+  "featured": false,
+  "servings": 4,
+  "totalMinutes": 30,
+  "categories": ["hlavné jedlo"],
+  "image": "/assets/images/fallback.svg",
+  "ingredients": [
+    {"amount": 250, "unit": "g", "name": "surovina", "note": "voliteľná poznámka"}
+  ],
+  "steps": [
+    {"text": "Prvý krok postupu.", "timerMinutes": null}
+  ],
+  "notes": ["Voliteľná poznámka."],
+  "source": {"type": "manual", "author": "", "url": ""}
+}

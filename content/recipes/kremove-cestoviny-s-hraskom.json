@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "slug": "kremove-cestoviny-s-hraskom",
+  "title": "Krémové cestoviny s hráškom",
+  "description": "Rýchle cestoviny s jemnou citrónovou omáčkou, hráškom a parmezánom.",
+  "status": "published",
+  "featured": true,
+  "servings": 4,
+  "totalMinutes": 25,
+  "categories": ["cestoviny", "rýchle", "vegetariánske"],
+  "image": "/assets/images/kremove-cestoviny.svg",
+  "ingredients": [
+    {"amount": 400, "unit": "g", "name": "cestoviny"},
+    {"amount": 250, "unit": "g", "name": "mrazený hrášok"},
+    {"amount": 200, "unit": "ml", "name": "smotana na varenie"},
+    {"amount": 60, "unit": "g", "name": "parmezán", "note": "najemno nastrúhaný"},
+    {"amount": 1, "unit": "ks", "name": "citrón", "note": "kôra a trochu šťavy"},
+    {"amount": 1, "unit": "PL", "name": "maslo"},
+    {"amount": null, "unit": "", "name": "soľ a čierne korenie", "note": "podľa chuti"}
+  ],
+  "steps": [
+    {"text": "Cestoviny uvarte v osolenej vode o minútu kratšie, než uvádza obal."},
+    {"text": "Posledné tri minúty pridajte do hrnca hrášok.", "timerMinutes": 3},
+    {"text": "Na panvici zohrejte smotanu s maslom, citrónovou kôrou a polovicou parmezánu."},
+    {"text": "Pridajte cestoviny s hráškom a trochu vody z varenia. Premiešajte do krémovej konzistencie."},
+    {"text": "Dochuťte citrónovou šťavou, korením a zvyšným parmezánom."}
+  ],
+  "notes": ["Na výraznejšiu chuť pridajte nasekanú bazalku alebo mätu."],
+  "source": {"type": "sample", "author": "Vzorový recept", "url": ""}
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "slug": "pecena-zelenina-s-fetou",
+  "title": "Pečená zelenina s fetou",
+  "description": "Farebná večera z jedného plechu s bylinkami, cícerom a fetou.",
+  "status": "published",
+  "featured": false,
+  "servings": 4,
+  "totalMinutes": 45,
+  "categories": ["hlavné jedlo", "vegetariánske", "jeden plech"],
+  "image": "/assets/images/pecena-zelenina.svg",
+  "ingredients": [
+    {"amount": 2, "unit": "ks", "name": "červená paprika"},
+    {"amount": 1, "unit": "ks", "name": "cuketa"},
+    {"amount": 1, "unit": "ks", "name": "červená cibuľa"},
+    {"amount": 400, "unit": "g", "name": "cícer", "note": "scedený"},
+    {"amount": 200, "unit": "g", "name": "feta"},
+    {"amount": 3, "unit": "PL", "name": "olivový olej"},
+    {"amount": 1, "unit": "ČL", "name": "sušené oregano"},
+    {"amount": null, "unit": "", "name": "soľ a čierne korenie", "note": "podľa chuti"}
+  ],
+  "steps": [
+    {"text": "Rúru predhrejte na 210 °C. Zeleninu nakrájajte na podobne veľké kúsky."},
+    {"text": "Na plechu premiešajte zeleninu, cícer, olej, oregano, soľ a korenie."},
+    {"text": "Pečte 25 minút, potom zeleninu premiešajte.", "timerMinutes": 25},
+    {"text": "Pridajte na väčšie kúsky rozdrobenú fetu a pečte ďalších 10 minút.", "timerMinutes": 10},
+    {"text": "Podávajte samostatne alebo s kuskusom a citrónovým jogurtom."}
+  ],
+  "notes": ["Použite zeleninu podľa sezóny; dobre funguje aj tekvica, baklažán alebo cherry paradajky."],
+  "source": {"type": "sample", "author": "Vzorový recept", "url": ""}
+}

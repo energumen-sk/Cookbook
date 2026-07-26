@@ -1,0 +1,49 @@
+<article class="recipe-page shell" data-recipe-slug="{{slug}}" data-base-servings="{{servings}}">
+  <nav class="recipe-toolbar" aria-label="Akcie receptu">
+    <a class="back-link" href="{{base}}/">← Všetky recepty</a>
+    <div class="toolbar-actions">
+      <button class="icon-button" type="button" data-share title="Zdieľať recept">Zdieľať</button>
+      <button class="icon-button" type="button" onclick="window.print()" title="Vytlačiť recept">Tlačiť</button>
+      <button class="button button-accent" type="button" data-kitchen-toggle>Kuchynský režim</button>
+    </div>
+  </nav>
+
+  <header class="recipe-intro">
+    <div class="recipe-cover-wrap">
+      <img class="recipe-cover" src="{{image_src}}" alt="{{image_alt}}" onerror="this.src='{{base}}/assets/images/fallback.svg'">
+      <button class="favorite-button favorite-large" type="button" data-favorite="{{slug}}" aria-label="Pridať medzi obľúbené">♡</button>
+    </div>
+    <div class="recipe-summary">
+      <span class="eyebrow">{{primary_category}}</span>
+      <h1>{{title}}</h1>
+      <p class="recipe-description">{{recipe_description}}</p>
+      <div class="meta-row">{{meta_chips}}</div>
+      <div class="servings-control" aria-label="Počet porcií">
+        <span>Porcie</span>
+        <button type="button" data-servings-minus aria-label="Znížiť počet porcií">−</button>
+        <strong data-servings-value>{{servings}}</strong>
+        <button type="button" data-servings-plus aria-label="Zvýšiť počet porcií">+</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="recipe-content-grid">
+    <section class="recipe-panel ingredients-panel">
+      <div class="panel-heading">
+        <div><span class="eyebrow">Pripraviť</span><h2>Ingrediencie</h2></div>
+        <button class="text-button" type="button" data-copy-ingredients>Kopírovať</button>
+      </div>
+      <ul class="ingredient-list">{{ingredients}}</ul>
+    </section>
+
+    <section class="recipe-panel steps-panel">
+      <div class="panel-heading">
+        <div><span class="eyebrow">Variť</span><h2>Postup</h2></div>
+      </div>
+      <ol class="step-list">{{steps}}</ol>
+    </section>
+  </div>
+
+  {{notes_section}}
+  {{source_section}}
+</article>
